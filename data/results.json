@@ -1,0 +1,63 @@
+[
+  {
+    "sessionId": "ses_1796571215934_bpl96",
+    "studentId": "s16",
+    "studentName": "梁登科",
+    "studentCls": "五丙",
+    "avatar": "astro",
+    "lessonId": "L9",
+    "lessonTitle": "第九課",
+    "mode": "listen",
+    "total": 8,
+    "answered": 1,
+    "firstTryCorrect": 0,
+    "starsEarned": 0,
+    "errors": [
+      {
+        "c": "譯",
+        "z": "ㄧˋ",
+        "w": "翻譯",
+        "parts": [
+          "言",
+          "睪"
+        ],
+        "lessonTitle": "第九課",
+        "mode": "listen",
+        "attempt": "詩"
+      }
+    ],
+    "details": [
+      {
+        "c": "譯",
+        "w": "翻譯",
+        "firstTryOk": false,
+        "recognized": "跳過"
+      }
+    ],
+    "timestamp": "2026-12-06T15:34:00.416Z"
+  },
+  {
+    "sessionId": "ses_1796571259119_bzkg9",
+    "studentId": "s16",
+    "studentName": "梁登科",
+    "studentCls": "五丙",
+    "avatar": "astro",
+    "lessonId": "L9",
+    "lessonTitle": "第九課",
+    "mode": "puzzle",
+    "total": 8,
+    "answered": 1,
+    "firstTryCorrect": 1,
+    "starsEarned": 12,
+    "errors": [],
+    "details": [
+      {
+        "c": "幣",
+        "w": "硬幣",
+        "firstTryOk": true,
+        "recognized": "敝巾"
+      }
+    ],
+    "timestamp": "2026-12-06T15:34:25.451Z"
+  }
+]

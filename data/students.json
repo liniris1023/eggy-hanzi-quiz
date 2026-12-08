@@ -1,0 +1,191 @@
+[
+  {
+    "id": "s01",
+    "no": 1,
+    "cls": "一乙",
+    "grade": 1,
+    "name": "柯宣軒",
+    "avatar": "yellow",
+    "stars": 0
+  },
+  {
+    "id": "s02",
+    "no": 2,
+    "cls": "一甲",
+    "grade": 1,
+    "name": "王粲鈞",
+    "avatar": "duck",
+    "stars": 0
+  },
+  {
+    "id": "s03",
+    "no": 3,
+    "cls": "一甲",
+    "grade": 1,
+    "name": "阮登輝",
+    "avatar": "astro",
+    "stars": 0
+  },
+  {
+    "id": "s04",
+    "no": 4,
+    "cls": "三甲",
+    "grade": 3,
+    "name": "楊汝鈺",
+    "avatar": "pink",
+    "stars": 0
+  },
+  {
+    "id": "s05",
+    "no": 5,
+    "cls": "三甲",
+    "grade": 3,
+    "name": "李炘晏",
+    "avatar": "dog",
+    "stars": 0
+  },
+  {
+    "id": "s06",
+    "no": 6,
+    "cls": "三丙",
+    "grade": 3,
+    "name": "柯睿軒",
+    "avatar": "purple",
+    "stars": 0
+  },
+  {
+    "id": "s07",
+    "no": 7,
+    "cls": "三乙",
+    "grade": 3,
+    "name": "蘇冠好",
+    "avatar": "mint",
+    "stars": 0
+  },
+  {
+    "id": "s08",
+    "no": 8,
+    "cls": "四甲",
+    "grade": 4,
+    "name": "柯翔浩",
+    "avatar": "orange",
+    "stars": 0
+  },
+  {
+    "id": "s09",
+    "no": 9,
+    "cls": "四甲",
+    "grade": 4,
+    "name": "姚宥峯",
+    "avatar": "yellow",
+    "stars": 0
+  },
+  {
+    "id": "s10",
+    "no": 10,
+    "cls": "四乙",
+    "grade": 4,
+    "name": "葉昱奇",
+    "avatar": "astro",
+    "stars": 0
+  },
+  {
+    "id": "s11",
+    "no": 11,
+    "cls": "四丙",
+    "grade": 4,
+    "name": "周彥諄",
+    "avatar": "duck",
+    "stars": 0
+  },
+  {
+    "id": "s12",
+    "no": 12,
+    "cls": "四丙",
+    "grade": 4,
+    "name": "柯語宸",
+    "avatar": "pink",
+    "stars": 0
+  },
+  {
+    "id": "s13",
+    "no": 13,
+    "cls": "四丙",
+    "grade": 4,
+    "name": "粘軒銘",
+    "avatar": "purple",
+    "stars": 0
+  },
+  {
+    "id": "s14",
+    "no": 14,
+    "cls": "五甲",
+    "grade": 5,
+    "name": "施政維",
+    "avatar": "duck",
+    "stars": 0
+  },
+  {
+    "id": "s15",
+    "no": 15,
+    "cls": "五甲",
+    "grade": 5,
+    "name": "黃偲嘉",
+    "avatar": "pink",
+    "stars": 0
+  },
+  {
+    "id": "s16",
+    "no": 16,
+    "cls": "五丙",
+    "grade": 5,
+    "name": "梁登科",
+    "avatar": "astro",
+    "stars": 0
+  },
+  {
+    "id": "s17",
+    "no": 17,
+    "cls": "五丙",
+    "grade": 5,
+    "name": "蘇冠衡",
+    "avatar": "duck",
+    "stars": 0
+  },
+  {
+    "id": "s18",
+    "no": 18,
+    "cls": "五丙",
+    "grade": 5,
+    "name": "陳侑秀",
+    "avatar": "dog",
+    "stars": 0
+  },
+  {
+    "id": "s19",
+    "no": 19,
+    "cls": "五丙",
+    "grade": 5,
+    "name": "姚宥岑",
+    "avatar": "mint",
+    "stars": 0
+  },
+  {
+    "id": "s20",
+    "no": 20,
+    "cls": "六丙",
+    "grade": 6,
+    "name": "蘇裕翔",
+    "avatar": "orange",
+    "stars": 0
+  },
+  {
+    "id": "s21",
+    "no": 21,
+    "cls": "六丁",
+    "grade": 6,
+    "name": "彭彥橙",
+    "avatar": "purple",
+    "stars": 0
+  }
+]
